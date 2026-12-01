@@ -16,14 +16,13 @@ I'm a first-year Software Engineering student at Sungkyunkwan University (SKKU) 
 **Sungkyunkwan University (SKKU)**, Suwon, South Korea  
 B.S. in Software Engineering, College of Engineering · [2026] – present
 
-## Experience
-
 ## Projects
 
 - **Tetris in C (SDL2)**: Tetris built in C with the SDL2 library for my C programming course.
 - **Personal Homepage**: this site, built with Jekyll and deployed with GitHub Actions to GitHub Pages.
 
 ## Awards
+Silver medal, Mongolian Mathematics Olympiad, 2023
 
 ## Contact
 
