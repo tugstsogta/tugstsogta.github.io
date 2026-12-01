@@ -14,7 +14,7 @@ I'm a first-year Software Engineering student at Sungkyunkwan University (SKKU) 
 ## Education
 
 **Sungkyunkwan University (SKKU)**, Suwon, South Korea  
-B.S. in Software Engineering, College of Engineering · [2026] – present
+B.S. in Software Engineering, College of Engineering · 2026 – present
 
 ## Experience
 
@@ -31,4 +31,4 @@ B.S. in Software Engineering, College of Engineering · [2026] – present
 ## Contact
 
 - Email: [tugstsogta@gmail.com](mailto:tugstsogta@gmail.com)
-- GitHub: github.com/tugstsogta(https://github.com/tugstsogta)
+- GitHub: [github.com/tugstsogta](https://github.com/tugstsogta)
