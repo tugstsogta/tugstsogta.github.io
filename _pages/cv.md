@@ -9,7 +9,7 @@ redirect_from:
 
 Education
 ======
-* B.S. in Software Engineering, Sungkyunkwan University (SKKU), [2026] – present
+* B.S. in Software Engineering, Sungkyunkwan University (SKKU), 2026 – present
 
 Experience
 ======
@@ -17,7 +17,7 @@ Experience
 
 Awards
 ======
-Silver medal, Mongoliam Mathematical Olympiad, 2023
+Silver medal, Mongolian Mathematical Olympiad, 2023
 
 Skills
 ======
