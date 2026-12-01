@@ -17,6 +17,7 @@ Experience
 
 Awards
 ======
+Silver medal, Mongoliam Mathematics Olympiad, 2023
 
 Skills
 ======
