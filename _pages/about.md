@@ -30,5 +30,5 @@ B.S. in Software Engineering, College of Engineering · [2026] – present
 
 ## Contact
 
-- Email: tugstsogta@gmail.com
+- Email: [tugstsogta@gmail.com](mailto:tugstsogta@gmail.com)
 - GitHub: github.com/tugstsogta(https://github.com/tugstsogta)
