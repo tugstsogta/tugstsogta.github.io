@@ -9,7 +9,7 @@ redirect_from:
 
 ## About
 
-I'm a first-year Software Engineering student at Sungkyunkwan University (SKKU) in South Korea. I'm from Mongolia and speak Mongolian and English. I'm interested in [mathematics, game development, algorithms].
+I'm a first-year Software Engineering student at Sungkyunkwan University (SKKU) in South Korea. I'm from Mongolia and speak Mongolian and English. I'm interested in mathematics, game development, algorithms.
 
 ## Education
 
@@ -30,5 +30,5 @@ B.S. in Software Engineering, College of Engineering · [2026] – present
 
 ## Contact
 
-- Email: [tugstsogta@gmail.com]
-- GitHub: [github.com/tugstsogta](https://github.com/tugstsogta)
+- Email: tugstsogta@gmail.com
+- GitHub: github.com/tugstsogta(https://github.com/tugstsogta)
